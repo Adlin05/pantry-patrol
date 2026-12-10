@@ -4,7 +4,7 @@ A smart fridge companion web application that helps users track ingredients and 
 
 ##demo
 
-https://github.com/Adlin05/pantry-patrol
+[https://github.com/Adlin05/pantry-patrol](https://adlin05.github.io/pantry-patrol/)
 
 ## Features
 - Add ingredients with purchase date
